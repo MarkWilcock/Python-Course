@@ -1,6 +1,6 @@
 # Python Course README
 
-This is the content of a set of Python courses.  For more details see [the course outlines](https://zomalex.co.uk/python-courses/python_course_list.html).  All the links open the Python code in Google Colab, so you can run the code and edit it to experiment with it.
+This is the content of a set of Python courses.  For more details see [the course outlines](https://zomalex.co.uk/outlines/python-course-list.html).  All the links open the Python code in Google Colab, so you can run the code and edit it to experiment with it.
 
 ## Foundation Course
 
